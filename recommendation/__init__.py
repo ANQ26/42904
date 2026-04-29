@@ -6,6 +6,7 @@ from .learning_path import LearningPathPlanner, PathNode
 from .exercise_recommender import ExerciseRecommender, RecommendationResult
 from .knowledge_gap import KnowledgeGapDetector, GapAnalysisResult
 from .adaptive_engine import AdaptiveLearningEngine
+from .enhanced_engine import EnhancedLearningEngine
 
 __all__ = [
     'LearningPathPlanner',
@@ -14,5 +15,6 @@ __all__ = [
     'RecommendationResult',
     'KnowledgeGapDetector',
     'GapAnalysisResult',
-    'AdaptiveLearningEngine'
+    'AdaptiveLearningEngine',
+    'EnhancedLearningEngine'
 ]
